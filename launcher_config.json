@@ -17,8 +17,8 @@
   "servers": [
     {
       "name": "Brilliant RP #1",
-      "ip": "141.95.190.145",
-      "port": 1357,
+      "ip": "188.127.241.74",
+      "port": 1056,
       "x2": false,
       "online": 0,
       "maxonline": 50
